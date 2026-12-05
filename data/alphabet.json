@@ -1,30 +1,394 @@
 [
-  { "id": "alif", "nom": "Alif", "prononciation": "a", "formes": { "isolee": "ا", "initiale": "ا", "mediane": "ـا", "finale": "ـا" } },
-  { "id": "baa", "nom": "Bâ'", "prononciation": "b", "formes": { "isolee": "ب", "initiale": "بـ", "mediane": "ـبـ", "finale": "ـب" } },
-  { "id": "taa", "nom": "Tâ'", "prononciation": "t", "formes": { "isolee": "ت", "initiale": "تـ", "mediane": "ـتـ", "finale": "ـت" } },
-  { "id": "thaa", "nom": "Thâ'", "prononciation": "th", "formes": { "isolee": "ث", "initiale": "ثـ", "mediane": "ـثـ", "finale": "ـث" } },
-  { "id": "jeem", "nom": "Jîm", "prononciation": "j", "formes": { "isolee": "ج", "initiale": "جـ", "mediane": "ـجـ", "finale": "ـج" } },
-  { "id": "haa", "nom": "Hâ'", "prononciation": "h", "formes": { "isolee": "ح", "initiale": "حـ", "mediane": "ـحـ", "finale": "ـح" } },
-  { "id": "khaa", "nom": "Khâ'", "prononciation": "kh", "formes": { "isolee": "خ", "initiale": "خـ", "mediane": "ـخـ", "finale": "ـخ" } },
-  { "id": "daal", "nom": "Dâl", "prononciation": "d", "formes": { "isolee": "د", "initiale": "د", "mediane": "ـد", "finale": "ـد" } },
-  { "id": "dhaal", "nom": "Dhâl", "prononciation": "dh", "formes": { "isolee": "ذ", "initiale": "ذ", "mediane": "ـذ", "finale": "ـذ" } },
-  { "id": "raa", "nom": "Râ'", "prononciation": "r", "formes": { "isolee": "ر", "initiale": "ر", "mediane": "ـر", "finale": "ـر" } },
-  { "id": "zay", "nom": "Zay", "prononciation": "z", "formes": { "isolee": "ز", "initiale": "ز", "mediane": "ـز", "finale": "ـز" } },
-  { "id": "seen", "nom": "Sîn", "prononciation": "s", "formes": { "isolee": "س", "initiale": "سـ", "mediane": "ـسـ", "finale": "ـس" } },
-  { "id": "sheen", "nom": "Shîn", "prononciation": "sh", "formes": { "isolee": "ش", "initiale": "شـ", "mediane": "ـشـ", "finale": "ـش" } },
-  { "id": "saad", "nom": "Sâd", "prononciation": "s", "formes": { "isolee": "ص", "initiale": "صـ", "mediane": "ـصـ", "finale": "ـص" } },
-  { "id": "daad", "nom": "Dâd", "prononciation": "d", "formes": { "isolee": "ض", "initiale": "ضـ", "mediane": "ـضـ", "finale": "ـض" } },
-  { "id": "taa_empha", "nom": "Tâ' (emphatique)", "prononciation": "t", "formes": { "isolee": "ط", "initiale": "طـ", "mediane": "ـطـ", "finale": "ـط" } },
-  { "id": "dhaa_empha", "nom": "Dhâ' (emphatique)", "prononciation": "dh", "formes": { "isolee": "ظ", "initiale": "ظـ", "mediane": "ـظـ", "finale": "ـظ" } },
-  { "id": "ayn", "nom": "'Ayn", "prononciation": "'", "formes": { "isolee": "ع", "initiale": "عـ", "mediane": "ـعـ", "finale": "ـع" } },
-  { "id": "ghayn", "nom": "Ghayn", "prononciation": "gh", "formes": { "isolee": "غ", "initiale": "غـ", "mediane": "ـغـ", "finale": "ـغ" } },
-  { "id": "faa", "nom": "Fâ'", "prononciation": "f", "formes": { "isolee": "ف", "initiale": "فـ", "mediane": "ـفـ", "finale": "ـف" } },
-  { "id": "qaaf", "nom": "Qâf", "prononciation": "q", "formes": { "isolee": "ق", "initiale": "قـ", "mediane": "ـقـ", "finale": "ـق" } },
-  { "id": "kaaf", "nom": "Kâf", "prononciation": "k", "formes": { "isolee": "ك", "initiale": "كـ", "mediane": "ـكـ", "finale": "ـك" } },
-  { "id": "laam", "nom": "Lâm", "prononciation": "l", "formes": { "isolee": "ل", "initiale": "لـ", "mediane": "ـلـ", "finale": "ـل" } },
-  { "id": "meem", "nom": "Mîm", "prononciation": "m", "formes": { "isolee": "م", "initiale": "مـ", "mediane": "ـمـ", "finale": "ـم" } },
-  { "id": "noon", "nom": "Nûn", "prononciation": "n", "formes": { "isolee": "ن", "initiale": "نـ", "mediane": "ـنـ", "finale": "ـن" } },
-  { "id": "haa_soft", "nom": "Hâ' (léger)", "prononciation": "h", "formes": { "isolee": "ه", "initiale": "هـ", "mediane": "ـهـ", "finale": "ـه" } },
-  { "id": "waaw", "nom": "Wâw", "prononciation": "w", "formes": { "isolee": "و", "initiale": "و", "mediane": "ـو", "finale": "ـو" } },
-  { "id": "yaa", "nom": "Yâ'", "prononciation": "y", "formes": { "isolee": "ي", "initiale": "يـ", "mediane": "ـيـ", "finale": "ـي" } }
+  {
+    "id": "alif",
+    "nom": "Alif",
+    "prononciation": "a / â",
+    "famille": "uniques",
+    "nonLianteGauche": true,
+    "formes": { "isolee": "ا", "initiale": "ا", "mediane": "ـا", "finale": "ـا" },
+    "exemples": {
+      "isolee": { "mot": "دار", "index": 1, "sens": "maison" },
+      "initiale": { "mot": "اسم", "index": 0, "sens": "nom" },
+      "mediane": { "mot": "كتاب", "index": 2, "sens": "livre" },
+      "finale": { "mot": "أنا", "index": 2, "sens": "moi" }
+    }
+  },
+  {
+    "id": "baa",
+    "nom": "Bâ'",
+    "prononciation": "b",
+    "famille": "baa_group",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "ب", "initiale": "بـ", "mediane": "ـبـ", "finale": "ـب" },
+    "exemples": {
+      "isolee": { "mot": "باب", "index": 2, "sens": "porte" },
+      "initiale": { "mot": "بيت", "index": 0, "sens": "maison" },
+      "mediane": { "mot": "جبل", "index": 1, "sens": "montagne" },
+      "finale": { "mot": "كلب", "index": 2, "sens": "chien" }
+    }
+  },
+  {
+    "id": "taa",
+    "nom": "Tâ'",
+    "prononciation": "t",
+    "famille": "baa_group",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "ت", "initiale": "تـ", "mediane": "ـتـ", "finale": "ـت" },
+    "exemples": {
+      "isolee": { "mot": "توت", "index": 2, "sens": "mûre" },
+      "initiale": { "mot": "تمر", "index": 0, "sens": "datte" },
+      "mediane": { "mot": "كتب", "index": 1, "sens": "livres" },
+      "finale": { "mot": "بيت", "index": 2, "sens": "maison" }
+    }
+  },
+  {
+    "id": "thaa",
+    "nom": "Thâ'",
+    "prononciation": "th",
+    "famille": "baa_group",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "ث", "initiale": "ثـ", "mediane": "ـثـ", "finale": "ـث" },
+    "exemples": {
+      "isolee": { "mot": "أثاث", "index": 3, "sens": "meubles" },
+      "initiale": { "mot": "ثلج", "index": 0, "sens": "neige" },
+      "mediane": { "mot": "مثلث", "index": 1, "sens": "triangle" },
+      "finale": { "mot": "بحث", "index": 2, "sens": "recherche" }
+    }
+  },
+  {
+    "id": "jeem",
+    "nom": "Jîm",
+    "prononciation": "j",
+    "famille": "jeem_group",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "ج", "initiale": "جـ", "mediane": "ـجـ", "finale": "ـج" },
+    "exemples": {
+      "isolee": { "mot": "تاج", "index": 2, "sens": "couronne" },
+      "initiale": { "mot": "جمل", "index": 0, "sens": "chameau" },
+      "mediane": { "mot": "شجر", "index": 1, "sens": "arbres" },
+      "finale": { "mot": "ثلج", "index": 2, "sens": "neige" }
+    }
+  },
+  {
+    "id": "haa",
+    "nom": "Hâ'",
+    "prononciation": "h (gorge)",
+    "famille": "jeem_group",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "ح", "initiale": "حـ", "mediane": "ـحـ", "finale": "ـح" },
+    "exemples": {
+      "isolee": { "mot": "تفاح", "index": 3, "sens": "pommes" },
+      "initiale": { "mot": "حليب", "index": 0, "sens": "lait" },
+      "mediane": { "mot": "بحر", "index": 1, "sens": "mer" },
+      "finale": { "mot": "ملح", "index": 2, "sens": "sel" }
+    }
+  },
+  {
+    "id": "khaa",
+    "nom": "Khâ'",
+    "prononciation": "kh",
+    "famille": "jeem_group",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "خ", "initiale": "خـ", "mediane": "ـخـ", "finale": "ـخ" },
+    "exemples": {
+      "isolee": { "mot": "خوخ", "index": 2, "sens": "pêche" },
+      "initiale": { "mot": "خبز", "index": 0, "sens": "pain" },
+      "mediane": { "mot": "نخل", "index": 1, "sens": "palmier" },
+      "finale": { "mot": "مطبخ", "index": 3, "sens": "cuisine" }
+    }
+  },
+  {
+    "id": "daal",
+    "nom": "Dâl",
+    "prononciation": "d",
+    "famille": "daal_group",
+    "nonLianteGauche": true,
+    "formes": { "isolee": "د", "initiale": "د", "mediane": "ـد", "finale": "ـد" },
+    "exemples": {
+      "isolee": { "mot": "ورد", "index": 2, "sens": "roses" },
+      "initiale": { "mot": "دب", "index": 0, "sens": "ours" },
+      "mediane": { "mot": "مدرسة", "index": 1, "sens": "école" },
+      "finale": { "mot": "يد", "index": 1, "sens": "main" }
+    }
+  },
+  {
+    "id": "dhaal",
+    "nom": "Dhâl",
+    "prononciation": "dh",
+    "famille": "daal_group",
+    "nonLianteGauche": true,
+    "formes": { "isolee": "ذ", "initiale": "ذ", "mediane": "ـذ", "finale": "ـذ" },
+    "exemples": {
+      "isolee": { "mot": "أستاذ", "index": 4, "sens": "professeur" },
+      "initiale": { "mot": "ذهب", "index": 0, "sens": "or" },
+      "mediane": { "mot": "بذور", "index": 1, "sens": "graines" },
+      "finale": { "mot": "تلميذ", "index": 4, "sens": "élève" }
+    }
+  },
+  {
+    "id": "raa",
+    "nom": "Râ'",
+    "prononciation": "r",
+    "famille": "raa_group",
+    "nonLianteGauche": true,
+    "formes": { "isolee": "ر", "initiale": "ر", "mediane": "ـر", "finale": "ـر" },
+    "exemples": {
+      "isolee": { "mot": "دار", "index": 2, "sens": "maison" },
+      "initiale": { "mot": "رمل", "index": 0, "sens": "sable" },
+      "mediane": { "mot": "شرب", "index": 1, "sens": "boire" },
+      "finale": { "mot": "قمر", "index": 2, "sens": "lune" }
+    }
+  },
+  {
+    "id": "zay",
+    "nom": "Zay",
+    "prononciation": "z",
+    "famille": "raa_group",
+    "nonLianteGauche": true,
+    "formes": { "isolee": "ز", "initiale": "ز", "mediane": "ـز", "finale": "ـز" },
+    "exemples": {
+      "isolee": { "mot": "موز", "index": 2, "sens": "banane" },
+      "initiale": { "mot": "زهر", "index": 0, "sens": "fleurs" },
+      "mediane": { "mot": "جزر", "index": 1, "sens": "carotte" },
+      "finale": { "mot": "خبز", "index": 2, "sens": "pain" }
+    }
+  },
+  {
+    "id": "seen",
+    "nom": "Sîn",
+    "prononciation": "s",
+    "famille": "seen_group",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "س", "initiale": "سـ", "mediane": "ـسـ", "finale": "ـس" },
+    "exemples": {
+      "isolee": { "mot": "رأس", "index": 2, "sens": "tête" },
+      "initiale": { "mot": "سمك", "index": 0, "sens": "poisson" },
+      "mediane": { "mot": "عسل", "index": 1, "sens": "miel" },
+      "finale": { "mot": "شمس", "index": 2, "sens": "soleil" }
+    }
+  },
+  {
+    "id": "sheen",
+    "nom": "Shîn",
+    "prononciation": "ch",
+    "famille": "seen_group",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "ش", "initiale": "شـ", "mediane": "ـشـ", "finale": "ـش" },
+    "exemples": {
+      "isolee": { "mot": "فراش", "index": 3, "sens": "papillons" },
+      "initiale": { "mot": "شمس", "index": 0, "sens": "soleil" },
+      "mediane": { "mot": "عشب", "index": 1, "sens": "herbe" },
+      "finale": { "mot": "عش", "index": 1, "sens": "nid" }
+    }
+  },
+  {
+    "id": "saad",
+    "nom": "Sâd",
+    "prononciation": "s (emph.)",
+    "famille": "saad_group",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "ص", "initiale": "صـ", "mediane": "ـصـ", "finale": "ـص" },
+    "exemples": {
+      "isolee": { "mot": "غوص", "index": 2, "sens": "plongée" },
+      "initiale": { "mot": "صباح", "index": 0, "sens": "matin" },
+      "mediane": { "mot": "بصل", "index": 1, "sens": "oignon" },
+      "finale": { "mot": "قفص", "index": 2, "sens": "cage" }
+    }
+  },
+  {
+    "id": "daad",
+    "nom": "Dâd",
+    "prononciation": "d (emph.)",
+    "famille": "saad_group",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "ض", "initiale": "ضـ", "mediane": "ـضـ", "finale": "ـض" },
+    "exemples": {
+      "isolee": { "mot": "أرض", "index": 2, "sens": "terre" },
+      "initiale": { "mot": "ضوء", "index": 0, "sens": "lumière" },
+      "mediane": { "mot": "أخضر", "index": 2, "sens": "vert" },
+      "finale": { "mot": "أبيض", "index": 3, "sens": "blanc" }
+    }
+  },
+  {
+    "id": "taa_empha",
+    "nom": "Tâ' (emphatique)",
+    "prononciation": "t (emph.)",
+    "famille": "taa_group",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "ط", "initiale": "طـ", "mediane": "ـطـ", "finale": "ـط" },
+    "exemples": {
+      "isolee": { "mot": "رباط", "index": 3, "sens": "lien" },
+      "initiale": { "mot": "طير", "index": 0, "sens": "oiseau" },
+      "mediane": { "mot": "مطر", "index": 1, "sens": "pluie" },
+      "finale": { "mot": "قط", "index": 1, "sens": "chat" }
+    }
+  },
+  {
+    "id": "dhaa_empha",
+    "nom": "Dhâ' (emphatique)",
+    "prononciation": "dh (emph.)",
+    "famille": "taa_group",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "ظ", "initiale": "ظـ", "mediane": "ـظـ", "finale": "ـظ" },
+    "exemples": {
+      "isolee": { "mot": "ألفاظ", "index": 4, "sens": "mots" },
+      "initiale": { "mot": "ظل", "index": 0, "sens": "ombre" },
+      "mediane": { "mot": "مظلة", "index": 1, "sens": "parapluie" },
+      "finale": { "mot": "حفظ", "index": 2, "sens": "mémorisation" }
+    }
+  },
+  {
+    "id": "ayn",
+    "nom": "'Ayn",
+    "prononciation": "' (gorge)",
+    "famille": "ayn_group",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "ع", "initiale": "عـ", "mediane": "ـعـ", "finale": "ـع" },
+    "exemples": {
+      "isolee": { "mot": "ذراع", "index": 3, "sens": "bras" },
+      "initiale": { "mot": "عين", "index": 0, "sens": "œil" },
+      "mediane": { "mot": "ملعب", "index": 2, "sens": "terrain" },
+      "finale": { "mot": "ربيع", "index": 3, "sens": "printemps" }
+    }
+  },
+  {
+    "id": "ghayn",
+    "nom": "Ghayn",
+    "prononciation": "gh",
+    "famille": "ayn_group",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "غ", "initiale": "غـ", "mediane": "ـغـ", "finale": "ـغ" },
+    "exemples": {
+      "isolee": { "mot": "فراغ", "index": 3, "sens": "espace" },
+      "initiale": { "mot": "غيم", "index": 0, "sens": "nuage" },
+      "mediane": { "mot": "صغير", "index": 1, "sens": "petit" },
+      "finale": { "mot": "صمغ", "index": 2, "sens": "colle" }
+    }
+  },
+  {
+    "id": "faa",
+    "nom": "Fâ'",
+    "prononciation": "f",
+    "famille": "faa_group",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "ف", "initiale": "فـ", "mediane": "ـفـ", "finale": "ـف" },
+    "exemples": {
+      "isolee": { "mot": "خروف", "index": 3, "sens": "mouton" },
+      "initiale": { "mot": "فيل", "index": 0, "sens": "éléphant" },
+      "mediane": { "mot": "مفتاح", "index": 1, "sens": "clé" },
+      "finale": { "mot": "صيف", "index": 2, "sens": "été" }
+    }
+  },
+  {
+    "id": "qaaf",
+    "nom": "Qâf",
+    "prononciation": "q",
+    "famille": "faa_group",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "ق", "initiale": "قـ", "mediane": "ـقـ", "finale": "ـق" },
+    "exemples": {
+      "isolee": { "mot": "سوق", "index": 2, "sens": "marché" },
+      "initiale": { "mot": "قمر", "index": 0, "sens": "lune" },
+      "mediane": { "mot": "بقرة", "index": 1, "sens": "vache" },
+      "finale": { "mot": "طريق", "index": 3, "sens": "chemin" }
+    }
+  },
+  {
+    "id": "kaaf",
+    "nom": "Kâf",
+    "prononciation": "k",
+    "famille": "uniques",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "ك", "initiale": "كـ", "mediane": "ـكـ", "finale": "ـك" },
+    "exemples": {
+      "isolee": { "mot": "شباك", "index": 3, "sens": "fenêtre" },
+      "initiale": { "mot": "كتاب", "index": 0, "sens": "livre" },
+      "mediane": { "mot": "مكتب", "index": 1, "sens": "bureau" },
+      "finale": { "mot": "سمك", "index": 2, "sens": "poisson" }
+    }
+  },
+  {
+    "id": "laam",
+    "nom": "Lâm",
+    "prononciation": "l",
+    "famille": "uniques",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "ل", "initiale": "لـ", "mediane": "ـلـ", "finale": "ـل" },
+    "exemples": {
+      "isolee": { "mot": "جبال", "index": 3, "sens": "montagnes" },
+      "initiale": { "mot": "ليل", "index": 0, "sens": "nuit" },
+      "mediane": { "mot": "قلم", "index": 1, "sens": "stylo" },
+      "finale": { "mot": "جبل", "index": 2, "sens": "montagne" }
+    }
+  },
+  {
+    "id": "meem",
+    "nom": "Mîm",
+    "prononciation": "m",
+    "famille": "uniques",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "م", "initiale": "مـ", "mediane": "ـمـ", "finale": "ـم" },
+    "exemples": {
+      "isolee": { "mot": "نوم", "index": 2, "sens": "sommeil" },
+      "initiale": { "mot": "ماء", "index": 0, "sens": "eau" },
+      "mediane": { "mot": "شمس", "index": 1, "sens": "soleil" },
+      "finale": { "mot": "قلم", "index": 2, "sens": "stylo" }
+    }
+  },
+  {
+    "id": "noon",
+    "nom": "Nûn",
+    "prononciation": "n",
+    "famille": "uniques",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "ن", "initiale": "نـ", "mediane": "ـنـ", "finale": "ـن" },
+    "exemples": {
+      "isolee": { "mot": "رمان", "index": 3, "sens": "grenade" },
+      "initiale": { "mot": "نجم", "index": 0, "sens": "étoile" },
+      "mediane": { "mot": "بنت", "index": 1, "sens": "fille" },
+      "finale": { "mot": "عين", "index": 2, "sens": "œil" }
+    }
+  },
+  {
+    "id": "haa_soft",
+    "nom": "Hâ' (léger)",
+    "prononciation": "h",
+    "famille": "uniques",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "ه", "initiale": "هـ", "mediane": "ـهـ", "finale": "ـه" },
+    "exemples": {
+      "isolee": { "mot": "مياه", "index": 3, "sens": "eaux" },
+      "initiale": { "mot": "هلال", "index": 0, "sens": "croissant de lune" },
+      "mediane": { "mot": "نهر", "index": 1, "sens": "rivière" },
+      "finale": { "mot": "وجه", "index": 2, "sens": "visage" }
+    }
+  },
+  {
+    "id": "waaw",
+    "nom": "Wâw",
+    "prononciation": "w / û",
+    "famille": "uniques",
+    "nonLianteGauche": true,
+    "formes": { "isolee": "و", "initiale": "و", "mediane": "ـو", "finale": "ـو" },
+    "exemples": {
+      "isolee": { "mot": "جرو", "index": 2, "sens": "chiot" },
+      "initiale": { "mot": "ورد", "index": 0, "sens": "roses" },
+      "mediane": { "mot": "نجوم", "index": 2, "sens": "étoiles" },
+      "finale": { "mot": "دلو", "index": 2, "sens": "seau" }
+    }
+  },
+  {
+    "id": "yaa",
+    "nom": "Yâ'",
+    "prononciation": "y / î",
+    "famille": "uniques",
+    "nonLianteGauche": false,
+    "formes": { "isolee": "ي", "initiale": "يـ", "mediane": "ـيـ", "finale": "ـي" },
+    "exemples": {
+      "isolee": { "mot": "شاي", "index": 2, "sens": "thé" },
+      "initiale": { "mot": "يد", "index": 0, "sens": "main" },
+      "mediane": { "mot": "بيت", "index": 1, "sens": "maison" },
+      "finale": { "mot": "كرسي", "index": 3, "sens": "chaise" }
+    }
+  }
 ]
